@@ -1,0 +1,9 @@
+{
+  "key.category.betterclearglass.main": "BetterClearGlass",
+  "key.betterclearglass.config": "Open Glass Settings",
+  "key.betterclearglass.zoom": "Glass-Piercing Zoom",
+  "key.betterclearglass.ghost": "Toggle Ghost Glass (X-Ray)",
+  "key.betterclearglass.preset": "Cycle Visual Preset",
+  "key.betterclearglass.scanner": "Toggle Glass Scanner HUD",
+  "screen.betterclearglass.title": "BetterClearGlass Settings"
+}

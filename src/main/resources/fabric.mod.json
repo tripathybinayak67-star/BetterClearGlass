@@ -1,0 +1,33 @@
+{
+	"schemaVersion": 1,
+	"id": "betterclearglass",
+	"version": "${version}",
+	"name": "BetterClearGlass",
+	"description": "Standalone zero-dependency Fabric mod removing harsh pixel borders on glass, stained glass, and ice, plus 24 optical, visual, and builder utilities.",
+	"authors": [
+		"BetterClearGlass Contributors"
+	],
+	"contact": {
+		"homepage": "https://modrinth.com/mod/betterclearglass",
+		"sources": "https://github.com/betterclearglass/BetterClearGlass"
+	},
+	"license": "MIT",
+	"icon": "assets/betterclearglass/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"io.betterclearglass.BetterClearGlass"
+		]
+	},
+	"mixins": [
+		{
+			"config": "betterclearglass.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.15.0",
+		"minecraft": ">=26.1 <=26.4.99",
+		"java": ">=25"
+	}
+}

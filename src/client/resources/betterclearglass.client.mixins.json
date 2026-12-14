@@ -1,0 +1,23 @@
+{
+	"required": true,
+	"package": "io.betterclearglass.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"SpriteContentsMixin",
+		"HalfTransparentBlockMixin",
+		"IronBarsBlockMixin",
+		"CameraMixin",
+		"MouseHandlerMixin",
+		"WaterFogEnvironmentMixin",
+		"MultiPlayerGameModeMixin",
+		"HudMixin",
+		"OptionsMixin",
+		"MinecraftMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
